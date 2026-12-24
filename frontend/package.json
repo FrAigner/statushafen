@@ -17,14 +17,14 @@
     "typecheck": "vue-tsc --build --force"
   },
   "dependencies": {
-    "@fontsource/ibm-plex-mono": "5.3.0",
-    "@fontsource/ibm-plex-sans": "5.3.0",
-    "@fontsource/inter": "5.3.0",
-    "dompurify": "^3.5.0",
-    "marked": "^18.2.1",
-    "sit-onyx": "^1.22.0",
-    "vue": "^3.5.46",
-    "vue-i18n": "^11.4.23",
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/ibm-plex-sans": "5.3.1",
+    "@fontsource/inter": "5.3.2",
+    "dompurify": "^3.5.2",
+    "marked": "^18.4.2",
+    "sit-onyx": "^1.23.1",
+    "vue": "^3.5.48",
+    "vue-i18n": "^11.5.3",
     "vue-router": "^4.6.4"
   },
   "overrides": {
@@ -33,26 +33,26 @@
     "minimatch": "^11.0.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@playwright/test": "^1.65.1",
-    "@stryker-mutator/core": "^10.1.1",
-    "@stryker-mutator/vitest-runner": "^10.1.1",
+    "@axe-core/playwright": "4.14.1",
+    "@playwright/test": "^1.66.1",
+    "@stryker-mutator/core": "^10.2.0",
+    "@stryker-mutator/vitest-runner": "^10.2.0",
     "@types/node": "24.19.2",
-    "@typescript-eslint/parser": "^8.74.0",
-    "@vitejs/plugin-vue": "^6.0.11",
+    "@typescript-eslint/parser": "^8.77.0",
+    "@vitejs/plugin-vue": "^6.1.2",
     "@vitest/coverage-v8": "^5.1.2",
     "@vue/eslint-config-typescript": "^14.9.0",
     "@vue/test-utils": "^2.6.0",
     "axe-core": "^4.14.1",
-    "eslint": "^10.15.0",
-    "eslint-plugin-vue": "^10.12.1",
+    "eslint": "^10.17.0",
+    "eslint-plugin-vue": "^10.14.0",
     "happy-dom": "^21.0.4",
     "jiti": "^2.7.0",
-    "jsdom": "^31.0.1",
-    "prettier": "^3.10.1",
+    "jsdom": "^31.3.0",
+    "prettier": "^3.10.3",
     "typescript": "6.0.3",
-    "vite": "^8.3.8",
+    "vite": "^8.4.5",
     "vitest": "^5.1.2",
-    "vue-tsc": "3.3.14"
+    "vue-tsc": "3.4.4"
   }
 }
